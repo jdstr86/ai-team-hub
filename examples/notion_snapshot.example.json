@@ -1,0 +1,18 @@
+{
+  "format": "ai-hub-notion-snapshot/1",
+  "snapshot_at": "2026-01-02T10:00:00+09:00",
+  "sources": ["지시 큐", "작업 보드"],
+  "aliases": {"Gemini": "제미나이"},
+  "items": [
+    {"id": "example-0001", "source": "작업 보드", "title": "겨울 간식 트렌드 3개 찾기",
+     "created": "2026-01-01T09:00:00+09:00", "bot": "Gemini", "sender": "대표",
+     "status": "완료", "last_edited": "2026-01-01T09:20:00+09:00"},
+    {"id": "example-0002", "source": "지시 큐", "title": "블로그 초안 쓰기",
+     "created": "2026-01-01T10:00:00+09:00", "bot": "클로드", "sender": "대표",
+     "status": "진행 중"}
+  ],
+  "routines": [
+    {"name": "아침 브리핑", "active": true, "time_checked": "확인", "last_result": "성공",
+     "fail_streak": 0, "bot": "제미나이", "when": "매일 07:00"}
+  ]
+}

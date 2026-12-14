@@ -1,0 +1,16 @@
+# 비밀값과 내 기록 (절대 올리지 않기)
+.env
+config.json
+config.json.bak*
+hub.db
+hub.db-*
+hub.lock
+backups/
+logs/
+results/
+notion_snapshot.json
+# 파이썬·운영체제 찌꺼기
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

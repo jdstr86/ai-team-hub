@@ -1,0 +1,48 @@
+{
+  "_설명": "보통은 '처음 설정'이 config.json을 자동으로 만들어요, 이 파일은 직접 채우고 싶을 때 보는 예시예요 (토큰은 여기 말고 .env에만)",
+  "owner_id": 0,
+  "group_chat_id": 0,
+  "manager": "그록",
+  "daily_report_hour": 9,
+  "dashboard_port": 8765,
+  "limits": {
+    "max_depth": 3,
+    "min_interval_sec": 5,
+    "daily_calls_per_agent": 50,
+    "dedupe_minutes": 10,
+    "card_max_chars": 400,
+    "max_tokens": 1500,
+    "summary_lines": 3
+  },
+  "agents": {
+    "그록": {
+      "role": "매니저, 누구에게 맡길지 애매한 요청만 받아 담당을 정함",
+      "adapter": "telegram_bot",
+      "bot_username": "",
+      "aliases": ["grok", "매니저"],
+      "keywords": [],
+      "_API로_쓰려면(유료)": {"adapter": "openai_compat", "base_url": "https://api.x.ai/v1", "key_env": "XAI_API_KEY", "model": ""}
+    },
+    "제미나이": {
+      "role": "빠른 검색과 자료 정리",
+      "adapter": "telegram_bot",
+      "bot_username": "",
+      "aliases": ["gemini", "제미"],
+      "keywords": ["검색", "찾아", "조사", "트렌드"],
+      "_API로_쓰려면(유료)": {"adapter": "gemini", "key_env": "GEMINI_API_KEY", "model": ""}
+    },
+    "클로드": {
+      "role": "글쓰기·대본·코드",
+      "adapter": "telegram_bot",
+      "bot_username": "",
+      "aliases": ["claude"],
+      "keywords": ["대본", "블로그", "코드"]
+    },
+    "챗GPT": {
+      "role": "아이디어와 기획 (봇이 없어서 카드를 직접 전달)",
+      "adapter": "manual",
+      "aliases": ["gpt", "지피티"],
+      "keywords": ["아이디어", "기획"]
+    }
+  }
+}
